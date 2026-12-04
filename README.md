@@ -3,7 +3,7 @@
 # Hi, I'm Durgaprasad Veesam 👋
 ### Entry-Level Cyber Security Analyst | SOC · Network Security · VAPT
 
-*Hyderabad, India · B.Tech Computer Science (2024) · 1 year as Network Administrator*
+*Hyderabad, India · B.Tech Computer Science · 1 year as Network Administrator*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/durgaprasad-v-128920420/)
 [![Email](https://img.shields.io/badge/Email-Contact%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=durgaprasadveesam.vdp@gmail.com)
