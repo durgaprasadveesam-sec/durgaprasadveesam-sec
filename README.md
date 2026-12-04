@@ -3,10 +3,10 @@
 # Hi, I'm Durgaprasad Veesam 👋
 ### Entry-Level Cyber Security Analyst | SOC · Network Security · VAPT
 
-*Hyderabad, India · B.Tech Computer Science · 1 year as Network Administrator*
+*Hyderabad, India · B.Tech Computer Science (2024) · 1 year as Network Administrator*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/durgaprasad-v-128920420/)
-[![Email](https://img.shields.io/badge/Email-Contact%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:durgaprasadveesam.vdp@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Contact%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=durgaprasadveesam.vdp@gmail.com)
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-Top%209%25-212C42?style=for-the-badge&logo=tryhackme&logoColor=red)](https://tryhackme.com/p/cyberpunk00)
 ![Open to Work](https://img.shields.io/badge/Status-Open%20to%20Work-success?style=for-the-badge)
 
@@ -46,16 +46,16 @@ I'm looking for an entry-level or junior role as a **Cyber Security Analyst, SOC
 
 ### 📈 Hands-On Practice (ongoing)
 
-- 🎯 **TryHackMe** —top 9% of users → [tryhackme.com/p/cyberpunk00](https://tryhackme.com/p/cyberpunk00)
+- 🎯 **TryHackMe** — 62+ rooms completed, top 9% of users → [tryhackme.com/p/cyberpunk00](https://tryhackme.com/p/cyberpunk00)
 - 🎯 **PortSwigger Web Security Academy** — 12+ labs solved, all core vulnerability classes (SQLi, Auth, Access Control, CSRF)
-- 🎯 **TryHackMe Advent of Cyber 2026** — daily write-ups posted on LinkedIn
+- 🎯 **TryHackMe Advent of Cyber 2026** — in progress, daily write-ups posted on LinkedIn
 
 ---
 
 ### 🎓 Training & Courses
 
-- Introduction to Cybersecurity — Cisco Networking Academy 
-- Networking Basics — Cisco Networking Academy 
+- Introduction to Cybersecurity — Cisco Networking Academy (93%)
+- Networking Basics — Cisco Networking Academy (98%)
 - Advance Certificate in Cybercrime and Digital Justice (participation) — Naksh Foundation
 
 ---
@@ -65,4 +65,4 @@ I'm looking for an entry-level or junior role as a **Cyber Security Analyst, SOC
 I'm actively applying for entry-level cyber security roles — if you're hiring or know of an opening, I'd really appreciate a connection or a referral.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/durgaprasad-v-128920420/)
-[![Email](https://img.shields.io/badge/Email-durgaprasadveesam.vdp%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:durgaprasadveesam.vdp@gmail.com)
+[![Email](https://img.shields.io/badge/Email-durgaprasadveesam.vdp%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=durgaprasadveesam.vdp@gmail.com)
