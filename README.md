@@ -44,9 +44,9 @@ I'm looking for an entry-level or junior role as a **Cyber Security Analyst, SOC
 
 ---
 
-### 📈 Hands-On Practice (ongoing)
+### 📈 Hands-On Practice
 
-- 🎯 **TryHackMe** — 62+ rooms completed, top 9% of users → [tryhackme.com/p/cyberpunk00](https://tryhackme.com/p/cyberpunk00)
+- 🎯 **TryHackMe** — top 9% of users → [tryhackme.com/p/cyberpunk00](https://tryhackme.com/p/cyberpunk00)
 - 🎯 **PortSwigger Web Security Academy** — 12+ labs solved, all core vulnerability classes (SQLi, Auth, Access Control, CSRF)
 - 🎯 **TryHackMe Advent of Cyber 2026** — in progress, daily write-ups posted on LinkedIn
 
@@ -54,8 +54,8 @@ I'm looking for an entry-level or junior role as a **Cyber Security Analyst, SOC
 
 ### 🎓 Training & Courses
 
-- Introduction to Cybersecurity — Cisco Networking Academy (93%)
-- Networking Basics — Cisco Networking Academy (98%)
+- Introduction to Cybersecurity — Cisco Networking Academy
+- Networking Basics — Cisco Networking Academy 
 - Advance Certificate in Cybercrime and Digital Justice (participation) — Naksh Foundation
 
 ---
